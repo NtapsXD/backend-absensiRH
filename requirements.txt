@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-multipart
+face_recognition
+numpy
+psycopg2-binary
+pandas
+openpyxl
+Pillow
+opencv-python-headless
